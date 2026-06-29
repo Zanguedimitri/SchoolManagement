@@ -1,0 +1,17 @@
+node_modules
+package-lock.json
+dist
+
+# Angular cache
+frontend/.angular/
+
+# Node
+frontend/node_modules/
+
+
+# Env
+.env
+*.env
+
+# Logs
+*.log
